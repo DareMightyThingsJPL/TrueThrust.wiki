@@ -22,3 +22,5 @@ Adds a window that can increase the maximum in-game physicswarp, as well as time
 Lack of issues and reliable.
 - **Cons:**
 Large and/or high TWR craft are prone to both breaking, wobbling and kraken attacks, especially at higher physicswarp.
+## **WarpThrust**
+Seems to be an update of PersistentThrust for modern KSP. I'll try it when I get the time.
