@@ -11,7 +11,8 @@ Due to the anemic thrust of some engines, it'll be very hard to use them. Fortun
 ## **PersistentThrustExtended**
 A mod that allows engines to function in timewarp. Also adds persistant holding of ship's direction in timewarp.
 - **Pros:**
-Easiest to use. Simply activate an engine and timewarp. 
+Easiest to use. Simply activate an engine and timewarp.
+The supplementary mod PersistentThrustNavigator allows for the effective plotting of trajectories for low-thrust propulsion systems. Very hands on, though.
 - **Cons:** 
 No longer under active development.
 NearFuturePropulsion's VASIMR and PITs drain more energy than they should. ElectricCharge can completely drain before reaching a given timewarp, thus causing electric engines to shut off and timewarp to stop.
